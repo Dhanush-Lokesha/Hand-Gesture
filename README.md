@@ -477,7 +477,7 @@ See [BUILD.md](BUILD.md) for comprehensive build instructions, troubleshooting, 
 
 ## �📝 License
 
-**Copyright (c) 2026 Nilesh Sarkar**
+**Copyright (c) 2026 Dhanush lokesha**
 
 All rights reserved. This software is proprietary and confidential.
 
